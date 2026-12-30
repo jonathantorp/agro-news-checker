@@ -1,5 +1,5 @@
 {
-  "last_successful_update": "2026-12-29T13:31:30.051329Z",
+  "last_successful_update": "2026-12-30T12:50:44.509159Z",
   "articles": [
     {
       "headline": "Økologi fylder mindre i landskabet for andet år i træk",
@@ -34,6 +34,15 @@
       "publisher": "okonu.dk",
       "publication_date": "2026-12-16T16:00:00Z",
       "first_discovered": "2026-12-20T10:50:15.148629Z",
+      "search_term": "Institut for Agroøkologi",
+      "source": "Bing News"
+    },
+    {
+      "headline": "Sekretariatsleder ved Institut for Agroøkologi",
+      "url": "https://www.altinget.dk/job/sekretariatsleder-ved-institut-for-agrooekologi",
+      "publisher": "www.altinget.dk",
+      "publication_date": "2026-12-15T02:18:00Z",
+      "first_discovered": "2026-12-30T12:50:44.509159Z",
       "search_term": "Institut for Agroøkologi",
       "source": "Bing News"
     },
@@ -4453,6 +4462,15 @@
       "publisher": "landbrugsavisen.dk",
       "publication_date": "2021-01-20T05:21:00Z",
       "first_discovered": "2026-07-25T07:28:43.248351Z",
+      "search_term": "Institut for Agroøkologi",
+      "source": "Bing News"
+    },
+    {
+      "headline": "Ny forskning skal finde Danmarks ældste øl",
+      "url": "https://www.avisen.dk/ny-forskning-skal-finde-danmarks-aeldste-oel_629668.aspx",
+      "publisher": "www.avisen.dk",
+      "publication_date": "2021-01-09T23:16:00Z",
+      "first_discovered": "2026-12-30T12:50:44.509159Z",
       "search_term": "Institut for Agroøkologi",
       "source": "Bing News"
     },
@@ -28673,6 +28691,33 @@
       "publication_date": null,
       "first_discovered": "2026-12-29T13:31:30.051329Z",
       "search_term": "\"AU Foulum\" agroøkologi",
+      "source": "Bing Web"
+    },
+    {
+      "headline": "Ydre Nørrebro - Kort og rute | Krak.dk",
+      "url": "https://www.krak.dk/kort/s%C3%B8g/n%C3%B8rrebro+copenhagen?t=geos",
+      "publisher": "www.krak.dk",
+      "publication_date": null,
+      "first_discovered": "2026-12-30T12:50:44.509159Z",
+      "search_term": "\"Department of Agroecology\" Aarhus",
+      "source": "Bing Web"
+    },
+    {
+      "headline": "Nørrebro, Copenhagen, Denmark - Google Maps",
+      "url": "https://www.google.com/maps/search/N%C3%B8rrebro",
+      "publisher": "www.google.com",
+      "publication_date": null,
+      "first_discovered": "2026-12-30T12:50:44.509159Z",
+      "search_term": "\"Department of Agroecology\" Aarhus",
+      "source": "Bing Web"
+    },
+    {
+      "headline": "Google Maps",
+      "url": "https://maps.google.dk/",
+      "publisher": "maps.google.dk",
+      "publication_date": null,
+      "first_discovered": "2026-12-30T12:50:44.509159Z",
+      "search_term": "\"Department of Agroecology\" Aarhus",
       "source": "Bing Web"
     }
   ]
