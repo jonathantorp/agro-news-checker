@@ -1,5 +1,5 @@
 {
-  "last_successful_update": "2027-01-01T13:39:43.744787Z",
+  "last_successful_update": "2027-01-02T12:13:45.377106Z",
   "articles": [
     {
       "headline": "Økologi fylder mindre i landskabet for andet år i træk",
@@ -2702,6 +2702,15 @@
       "source": "Bing Web"
     },
     {
+      "headline": "Mother – surdejspizza fra brændefyret ovn i Kødbyen",
+      "url": "https://xn--restaurantkbenhavn-q4b.dk/mother-hvor-surdej-og-ild-modes",
+      "publisher": "xn--restaurantkbenhavn-q4b.dk",
+      "publication_date": "2025-04-14T12:25:46Z",
+      "first_discovered": "2027-01-02T12:13:45.377106Z",
+      "search_term": "\"Department of Agroecology\" Aarhus",
+      "source": "Bing Web"
+    },
+    {
       "headline": "Chicago! Um guia completo com tudo para a sua viagem!",
       "url": "https://guia.melhoresdestinos.com.br/chicago-estados-unidos.html",
       "publisher": "guia.melhoresdestinos.com.br",
@@ -3834,6 +3843,15 @@
       "first_discovered": "2026-07-27T08:48:06.225454Z",
       "search_term": "\"Department of Agroecology\" Aarhus",
       "source": "Bing Web"
+    },
+    {
+      "headline": "Dansk forskning af støv skal styrke Grønlands landbrug",
+      "url": "https://effektivtlandbrug.landbrugnet.dk/artikler/business/84608/dansk-forskning-af-stoev-skal-styrke-groenlands-landbrug",
+      "publisher": "effektivtlandbrug.landbrugnet.dk",
+      "publication_date": "2022-12-08T03:01:00Z",
+      "first_discovered": "2027-01-02T12:13:45.377106Z",
+      "search_term": "\"Aarhus Universitet\" agroøkologi",
+      "source": "Bing News"
     },
     {
       "headline": "Fremtidens brød kan blive bagt på byg",
@@ -5137,6 +5155,15 @@
       "publisher": "videnskab.dk",
       "publication_date": "2019-09-04T02:00:00Z",
       "first_discovered": "2027-01-01T13:39:43.744787Z",
+      "search_term": "\"Aarhus Universitet\" agroøkologi",
+      "source": "Bing News"
+    },
+    {
+      "headline": "Institutleder fratræder efter omdiskuteret oksekødsrapport",
+      "url": "https://www.altinget.dk/foedevarer/artikel/institutleder-stopper-efter-omdiskuteret-oksekoedsraport",
+      "publisher": "www.altinget.dk",
+      "publication_date": "2019-09-03T09:43:00Z",
+      "first_discovered": "2027-01-02T12:13:45.377106Z",
       "search_term": "\"Aarhus Universitet\" agroøkologi",
       "source": "Bing News"
     },
@@ -28853,6 +28880,51 @@
       "publication_date": null,
       "first_discovered": "2027-01-01T13:39:43.744787Z",
       "search_term": "\"AU Flakkebjerg\" agroøkologi",
+      "source": "Bing Web"
+    },
+    {
+      "headline": "What Is Power Query? - Power Query | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/power-query/power-query-what-is-power-query",
+      "publisher": "learn.microsoft.com",
+      "publication_date": null,
+      "first_discovered": "2027-01-02T12:13:45.377106Z",
+      "search_term": "Institut for Agroøkologi",
+      "source": "Bing Web"
+    },
+    {
+      "headline": "mother, København: anmeldelser, åbningstider og kontakt",
+      "url": "https://localdenmark.net/virksomhed/mother-koebenhavn",
+      "publisher": "localdenmark.net",
+      "publication_date": null,
+      "first_discovered": "2027-01-02T12:13:45.377106Z",
+      "search_term": "\"Department of Agroecology\" Aarhus",
+      "source": "Bing Web"
+    },
+    {
+      "headline": "mother - Restaurant i Vesterbro, København",
+      "url": "https://peperoncino.dk/restaurant/mother",
+      "publisher": "peperoncino.dk",
+      "publication_date": null,
+      "first_discovered": "2027-01-02T12:13:45.377106Z",
+      "search_term": "\"Department of Agroecology\" Aarhus",
+      "source": "Bing Web"
+    },
+    {
+      "headline": "Kort over Rusland - Østeuropa - Mapcarta",
+      "url": "https://mapcarta.com/da/Rusland",
+      "publisher": "mapcarta.com",
+      "publication_date": null,
+      "first_discovered": "2027-01-02T12:13:45.377106Z",
+      "search_term": "\"AU Foulum\" agroøkologi",
+      "source": "Bing Web"
+    },
+    {
+      "headline": "Map of Russia: Regions & Cities (Interactive)",
+      "url": "https://mapsofearth.com/russia",
+      "publisher": "mapsofearth.com",
+      "publication_date": null,
+      "first_discovered": "2027-01-02T12:13:45.377106Z",
+      "search_term": "\"AU Foulum\" agroøkologi",
       "source": "Bing Web"
     }
   ]
